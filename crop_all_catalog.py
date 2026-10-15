@@ -1,6 +1,8 @@
 from PIL import Image
 import os
 
+import utils.transport
+import utils.session
 os.makedirs('public/catalog/products', exist_ok=True)
 
 # Grid parameters based on 1241x1755 page rendering
